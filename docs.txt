@@ -1,0 +1,145 @@
+Real Estate Website — Implementation Plan
+Build a complete, professional real estate website (~12 pages) with property search, interactive maps, lead forms, and modern design. Static HTML/CSS/JS — no framework — for maximum simplicity and performance.
+
+Proposed Changes
+Foundation — Project Structure
+REAL ESTATE/
+├── index.html                  # Homepage
+├── listings.html               # Property search & listings
+├── property.html               # Single property detail (query param ?id=)
+├── agents.html                 # Team grid
+├── agent.html                  # Individual agent profile (?id=)
+├── about.html                  # About Us
+├── blog.html                   # Blog listing
+├── blog-post.html              # Single blog post (?id=)
+├── neighborhoods.html          # Neighborhood guides
+├── neighborhood.html           # Individual guide (?id=)
+├── contact.html                # Contact + forms
+├── privacy.html                # Privacy Policy
+├── terms.html                  # Terms of Service
+├── css/
+│   └── style.css               # Complete design system
+├── js/
+│   ├── main.js                 # Shared: header, footer, search, nav
+│   ├── utils.js                # Form validation, lazy load, helpers
+│   ├── home.js                 # Homepage logic (carousel, stats)
+│   ├── listings.js             # Search filters, map, pagination
+│   ├── property.js             # Gallery, mortgage calc, contact form
+│   ├── agents.js               # Agent grid rendering
+│   ├── blog.js                 # Blog listing & filtering
+│   └── neighborhoods.js        # Neighborhood rendering
+├── data/
+│   ├── properties.json         # 8 sample properties
+│   ├── agents.json             # 4 sample agents
+│   ├── blog.json               # 6 sample blog posts
+│   └── neighborhoods.json      # 4 neighborhoods
+└── images/                     # Generated images for properties, agents, etc.
+Design System (css/style.css)
+[NEW] 
+style.css
+Colors: Primary #007BFF, accent teal #0CBABA, dark #1a1a2e, neutral grays
+Typography: Inter from Google Fonts, responsive sizing
+Components: Cards, buttons, forms, modals, carousels, badges
+Layout: CSS Grid/Flexbox, container system, responsive breakpoints
+Animations: Fade-ins, hover effects, smooth transitions
+Dark header/footer with glassmorphism effects
+Shared Components (js/main.js)
+[NEW] 
+main.js
+Inject sticky header with nav links (Home, Buy, Sell, Rent, Neighborhoods, Blog, Agents, Contact)
+Mobile hamburger menu
+Global search bar with autocomplete
+Inject footer (quick links, newsletter form, social icons, legal links)
+Breadcrumb generator
+Active page indicator
+Data Files
+[NEW] 
+properties.json
+8 sample properties with all fields: id, title, address, price, type, beds, baths, sqft, description, images, amenities, agentId, status, coordinates, virtualTourUrl.
+
+[NEW] 
+agents.json
+4 agents with: id, name, title, specialties, bio, photo, phone, email, listings, testimonials.
+
+[NEW] 
+blog.json
+6 blog posts with: id, title, category, excerpt, content, author, date, image, readTime.
+
+[NEW] 
+neighborhoods.json
+4 neighborhoods with: id, name, overview, demographics, schools, parks, propertyStats, featuredListings, image, coordinates.
+
+Pages (12 total)
+[NEW] 
+index.html
+Hero with gradient overlay + search, featured listings carousel, stats counters, neighborhood grid, CTA valuation banner, blog teaser.
+
+[NEW] 
+listings.html
+Filter bar, results grid, Leaflet.js map with markers, pagination, favorites toggle.
+
+[NEW] 
+property.html
+Image gallery, sticky info panel, amenities, agent card, mortgage calculator, similar properties.
+
+[NEW] 
+agents.html
+ / 
+agent.html
+Team grid → individual profile with bio, listings, testimonials, contact form.
+
+[NEW] 
+about.html
+Company story, mission, milestones counter, trust signals.
+
+[NEW] 
+blog.html
+ / 
+blog-post.html
+Category-filtered article cards → single post with rich text, related posts, share buttons.
+
+[NEW] 
+neighborhoods.html
+ / 
+neighborhood.html
+Area overview grid → individual guide with map, demographics, listings.
+
+[NEW] 
+contact.html
+Embedded map, multi-purpose form (inquiry type selector), hours, chat widget placeholder.
+
+[NEW] 
+privacy.html
+ / 
+terms.html
+Standard legal pages with professional formatting.
+
+Key Technical Decisions
+Decision	Choice	Rationale
+Framework	None (vanilla HTML/CSS/JS)	Maximum simplicity, no build step
+CSS	Vanilla CSS with custom properties	Full control, per user's stack preference
+Maps	Leaflet.js (CDN)	Free, no API key needed
+Fonts	Inter (Google Fonts CDN)	Modern, highly readable
+Data	JSON files loaded via fetch	Easy to edit, future API-ready
+Routing	Separate HTML files + query params	Simple, SEO-friendly
+Images	AI-generated via tool	Professional, unique visuals
+Verification Plan
+Browser Testing
+Open each page via local server and verify:
+Header/footer renders correctly on all pages
+Navigation links work across all pages
+Property search filters work on listings page
+Map loads with pins on listings page
+Property detail page loads correct data from query param
+Mortgage calculator produces correct results
+All forms validate inputs and show success messages
+Mobile responsive layout (resize browser)
+Images lazy load correctly
+Manual Verification
+Start a local server: npx -y serve . in the project root
+Open http://localhost:3000 in the browser
+Navigate through all pages using the header nav
+Test property search filters on the listings page
+Click a property card to verify detail page loads
+Fill out the contact form and verify validation
+Resize browser to mobile widths to check responsiveness
