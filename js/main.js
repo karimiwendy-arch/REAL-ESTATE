@@ -19,9 +19,9 @@ function injectHeader() {
   header.setAttribute('role', 'banner');
   header.innerHTML = `
     <div class="header-inner">
-      <a href="index.html" class="logo" aria-label="Prime Properties Kenya Home">
+      <a href="index.html" class="logo" aria-label="Karimi Properties Kenya Home">
         <div class="logo-icon">🏠</div>
-        <span>Prime<span style="color:var(--accent)">Properties</span></span>
+        <span>Karimi<span style="color:var(--accent)">Properties</span></span>
       </a>
       <nav class="nav-links" role="navigation" aria-label="Main Navigation">
         <a href="index.html" data-page="index">Home</a>
@@ -73,7 +73,7 @@ function injectFooter() {
         <div class="footer-brand">
           <a href="index.html" class="logo" style="color:#fff;margin-bottom:var(--space-md)">
             <div class="logo-icon">🏠</div>
-            <span>Prime<span style="color:var(--accent)">Properties</span></span>
+            <span>Karimi<span style="color:var(--accent)">Properties</span></span>
           </a>
           <p>Your trusted partner in finding the perfect property in Kenya. With over 15 years of experience, we've helped thousands of families find their dream homes.</p>
           <div class="footer-social">
@@ -115,7 +115,7 @@ function injectFooter() {
         </div>
       </div>
       <div class="footer-bottom">
-        <p>&copy; 2026 PrimeProperties Kenya. All rights reserved.</p>
+        <p>&copy; 2026 Karimi Properties Kenya. All rights reserved.</p>
         <div>
           <a href="privacy.html">Privacy</a> &nbsp;|&nbsp;
           <a href="terms.html">Terms</a>
@@ -173,7 +173,7 @@ async function handleGlobalSearch(query) {
         </div>
       </a>
     `).join('') : '<p style="padding:var(--space-md);color:var(--text-muted)">No properties found.</p>';
-  } catch(e) { container.innerHTML = ''; }
+  } catch (e) { container.innerHTML = ''; }
 }
 
 // ---------- SCROLL HEADER ----------

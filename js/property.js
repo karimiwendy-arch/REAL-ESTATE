@@ -8,7 +8,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     const agents = await fetchJSON('data/agents.json');
     const agent = agents.find(a => a.id === property.agentId);
 
-    document.title = `${property.title} — Prime Properties Kenya`;
+    document.title = `${property.title} — Karimi Properties Kenya`;
     renderBreadcrumbs('#breadcrumbs-container', [
         { label: 'Home', url: 'index.html' },
         { label: 'Listings', url: 'listings.html' },
