@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agent Profile — Prime Properties Kenya</title>
+    <meta name="description" content="View agent profile, bio, listings, and testimonials.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <section class="page-hero">
+        <div class="container">
+            <h1 id="agent-page-name">Agent Profile</h1>
+            <p id="agent-page-title"></p>
+        </div>
+    </section>
+    <section class="section">
+        <div class="container">
+            <div id="breadcrumbs-container"></div>
+            <div class="about-grid" style="margin-bottom:var(--space-3xl)">
+                <div class="about-img"><img id="agent-page-photo" src="" alt="Agent" style="height:400px"></div>
+                <div>
+                    <h2 style="font-size:var(--fs-2xl);font-weight:800;margin-bottom:var(--space-sm)"
+                        id="agent-detail-name"></h2>
+                    <p style="color:var(--primary);font-weight:600;margin-bottom:var(--space-lg)"
+                        id="agent-detail-title"></p>
+                    <p style="line-height:1.9;color:var(--text-light);margin-bottom:var(--space-xl)"
+                        id="agent-detail-bio"></p>
+                    <div id="agent-detail-specialties"
+                        style="display:flex;gap:var(--space-sm);flex-wrap:wrap;margin-bottom:var(--space-xl)"></div>
+                    <div id="agent-detail-contact" style="display:flex;gap:var(--space-md)"></div>
+                </div>
+            </div>
+            <h2 style="font-size:var(--fs-xl);font-weight:700;margin-bottom:var(--space-lg)">Listings by This Agent</h2>
+            <div class="property-grid" id="agent-listings"></div>
+            <h2 style="font-size:var(--fs-xl);font-weight:700;margin:var(--space-3xl) 0 var(--space-lg)">Client
+                Testimonials</h2>
+            <div class="testimonials-grid" id="agent-testimonials"></div>
+            <!-- Contact Form -->
+            <div style="max-width:600px;margin:var(--space-3xl) auto 0">
+                <h2 style="font-size:var(--fs-xl);font-weight:700;margin-bottom:var(--space-lg);text-align:center">
+                    Contact This Agent</h2>
+                <form onsubmit="handleContactForm(event,'agent-form-msg')">
+                    <div class="form-row">
+                        <div class="form-group"><input class="form-control" placeholder="Your Name" required></div>
+                        <div class="form-group"><input class="form-control" type="email" placeholder="Email" required>
+                        </div>
+                    </div>
+                    <div class="form-group"><input class="form-control" type="tel" placeholder="Phone Number"></div>
+                    <div class="form-group"><textarea class="form-control" placeholder="Your message..." required
+                            rows="4"></textarea></div>
+                    <button type="submit" class="btn btn-primary" style="width:100%">Send Message</button>
+                    <div id="agent-form-msg" class="form-message" style="margin-top:var(--space-md)"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+    <script src="js/utils.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/agents.js"></script>
+</body>
+
+</html>

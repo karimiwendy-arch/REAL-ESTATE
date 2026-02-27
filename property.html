@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Property Details — Prime Properties Kenya</title>
+    <meta name="description"
+        content="View property details, photos, virtual tour, amenities, and contact the listing agent.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+
+<body>
+    <div class="property-hero">
+        <div class="container" style="padding-top:var(--space-xl)">
+            <div id="breadcrumbs-container"></div>
+            <div class="gallery-main" id="gallery-main"><img id="gallery-main-img" src="" alt="Property"></div>
+            <div class="gallery-thumbs" id="gallery-thumbs"></div>
+        </div>
+    </div>
+
+    <section class="section" style="padding-top:var(--space-xl)">
+        <div class="container">
+            <div class="property-detail-layout">
+                <!-- Main Content -->
+                <div>
+                    <h1 id="property-title"
+                        style="font-size:var(--fs-2xl);font-weight:800;margin-bottom:var(--space-sm)"></h1>
+                    <p id="property-address"
+                        style="color:var(--text-light);margin-bottom:var(--space-xl);font-size:var(--fs-md)"></p>
+                    <h2 style="font-size:var(--fs-lg);font-weight:700;margin-bottom:var(--space-md)">Description</h2>
+                    <p id="property-desc"
+                        style="line-height:1.9;color:var(--text-light);margin-bottom:var(--space-2xl)"></p>
+                    <h2 style="font-size:var(--fs-lg);font-weight:700;margin-bottom:var(--space-md)">Amenities &
+                        Features</h2>
+                    <div class="amenities-grid" id="amenities-grid" style="margin-bottom:var(--space-2xl)"></div>
+                    <h2 style="font-size:var(--fs-lg);font-weight:700;margin-bottom:var(--space-md)">Location</h2>
+                    <div class="contact-map" id="property-map" style="margin-bottom:var(--space-2xl)"></div>
+
+                    <!-- Mortgage Calculator -->
+                    <div class="mortgage-calc">
+                        <h3>Mortgage Calculator</h3>
+                        <div class="form-row">
+                            <div class="form-group"><label>Property Price (KES)</label><input class="form-control"
+                                    id="calc-price" type="number" readonly></div>
+                            <div class="form-group"><label>Down Payment (%)</label><input class="form-control"
+                                    id="calc-down" type="number" value="20" min="0" max="100"></div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group"><label>Interest Rate (%)</label><input class="form-control"
+                                    id="calc-rate" type="number" value="14" step="0.1"></div>
+                            <div class="form-group"><label>Loan Term (Years)</label><input class="form-control"
+                                    id="calc-term" type="number" value="20" min="1" max="30"></div>
+                        </div>
+                        <button class="btn btn-primary" onclick="calculateMortgage()"
+                            style="width:100%">Calculate</button>
+                        <div class="calc-result" id="calc-result" style="display:none">
+                            <div class="monthly" id="calc-monthly"></div>
+                            <span>Estimated Monthly Payment</span>
+                        </div>
+                    </div>
+
+                    <!-- Similar Properties -->
+                    <div style="margin-top:var(--space-3xl)">
+                        <h2 style="font-size:var(--fs-lg);font-weight:700;margin-bottom:var(--space-lg)">Similar
+                            Properties</h2>
+                        <div class="property-grid" id="similar-grid"></div>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <div>
+                    <div class="property-info-card">
+                        <div id="property-status-badge" style="margin-bottom:var(--space-md)"></div>
+                        <div class="property-price-big" id="sidebar-price"></div>
+                        <div class="property-address-big" id="sidebar-address"></div>
+                        <div class="property-specs-big" id="sidebar-specs"></div>
+                        <a href="#contact-form" class="btn btn-primary"
+                            style="width:100%;margin-bottom:var(--space-sm)">Schedule Tour</a>
+                        <button class="btn btn-secondary" style="width:100%" onclick="shareProperty()">Share
+                            Property</button>
+                    </div>
+                    <div class="agent-card-sidebar" id="agent-card"></div>
+                    <!-- Contact Form -->
+                    <div class="agent-card-sidebar" id="contact-form" style="margin-top:var(--space-xl)">
+                        <h3 style="font-weight:700;margin-bottom:var(--space-lg)">Schedule a Tour</h3>
+                        <form onsubmit="handleContactForm(event,'tour-form-msg')">
+                            <div class="form-group"><input class="form-control" placeholder="Your Name" required></div>
+                            <div class="form-group"><input class="form-control" type="email" placeholder="Email Address"
+                                    required></div>
+                            <div class="form-group"><input class="form-control" type="tel" placeholder="Phone Number"
+                                    required></div>
+                            <div class="form-group"><input class="form-control" type="date"
+                                    placeholder="Preferred Date"></div>
+                            <div class="form-group"><textarea class="form-control" placeholder="Message (optional)"
+                                    rows="3"></textarea></div>
+                            <button type="submit" class="btn btn-primary" style="width:100%">Request Tour</button>
+                            <div id="tour-form-msg" class="form-message" style="margin-top:var(--space-md)"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/property.js"></script>
+</body>
+
+</html>

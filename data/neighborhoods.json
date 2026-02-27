@@ -1,0 +1,134 @@
+[
+    {
+        "id": "NBH-001",
+        "name": "Westlands",
+        "city": "Nairobi",
+        "overview": "Westlands is Nairobi's premier commercial and residential hub, known for its modern high-rises, vibrant nightlife, upscale shopping centers like Sarit Centre and Westgate, and excellent dining options. The area offers a cosmopolitan lifestyle with easy access to major business centers, international schools, and healthcare facilities. Westlands has seen significant development in recent years, making it one of the most sought-after addresses in the city.",
+        "demographics": {
+            "population": "85,000+",
+            "avgAge": "32",
+            "avgIncome": "KES 150,000/month"
+        },
+        "schools": [
+            "Aga Khan Academy",
+            "Brookhouse School",
+            "Westlands Primary"
+        ],
+        "parks": [
+            "Karura Forest",
+            "City Park"
+        ],
+        "propertyStats": {
+            "avgPrice": "KES 45M",
+            "priceGrowth": "5.8%",
+            "rentalYield": "5.5%"
+        },
+        "featuredListings": [
+            "PROP-002"
+        ],
+        "image": "https://images.unsplash.com/photo-1611348586804-61bf6c080437?w=800",
+        "coordinates": [
+            -1.2674,
+            36.8110
+        ]
+    },
+    {
+        "id": "NBH-002",
+        "name": "Karen",
+        "city": "Nairobi",
+        "overview": "Karen is an upscale leafy suburb named after the famous Danish author Karen Blixen. Known for its spacious plots, horse riding culture, and proximity to the Ngong Hills, Karen offers a serene rural feel while being just 15 km from the city center. The area is home to the Karen Blixen Museum, Giraffe Centre, and several world-class restaurants. Karen Properties sit on generous plots averaging half an acre to several acres.",
+        "demographics": {
+            "population": "35,000+",
+            "avgAge": "38",
+            "avgIncome": "KES 250,000/month"
+        },
+        "schools": [
+            "Braeburn School Karen",
+            "Karen C Primary",
+            "Banda School"
+        ],
+        "parks": [
+            "Ngong Hills",
+            "Karen Blixen Museum Gardens",
+            "Oloolua Nature Trail"
+        ],
+        "propertyStats": {
+            "avgPrice": "KES 75M",
+            "priceGrowth": "3.5%",
+            "rentalYield": "4.2%"
+        },
+        "featuredListings": [
+            "PROP-005"
+        ],
+        "image": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800",
+        "coordinates": [
+            -1.3200,
+            36.7100
+        ]
+    },
+    {
+        "id": "NBH-003",
+        "name": "Kilimani",
+        "city": "Nairobi",
+        "overview": "Kilimani is a vibrant, centrally located neighborhood that has transformed from a quiet residential area into a bustling mixed-use district. Popular with young professionals and expatriates, Kilimani offers a perfect blend of residential comfort and urban convenience. The area features numerous restaurants, cafés, co-working spaces, and is within walking distance of the Nairobi CBD. Recent development has brought modern apartment complexes and lifestyle amenities.",
+        "demographics": {
+            "population": "60,000+",
+            "avgAge": "29",
+            "avgIncome": "KES 120,000/month"
+        },
+        "schools": [
+            "Kilimani Primary",
+            "Riara Group of Schools",
+            "Cavina School"
+        ],
+        "parks": [
+            "Uhuru Gardens",
+            "DOD Open Space"
+        ],
+        "propertyStats": {
+            "avgPrice": "KES 18M",
+            "priceGrowth": "4.5%",
+            "rentalYield": "6.2%"
+        },
+        "featuredListings": [
+            "PROP-004"
+        ],
+        "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800",
+        "coordinates": [
+            -1.2921,
+            36.7850
+        ]
+    },
+    {
+        "id": "NBH-004",
+        "name": "Diani Beach",
+        "city": "Kwale County",
+        "overview": "Diani Beach is a world-renowned coastal paradise located 30 km south of Mombasa. Famous for its pristine white-sand beaches, crystal-clear turquoise waters, and coral reefs, Diani has been voted Africa's leading beach destination multiple times. The area offers a relaxed tropical lifestyle with water sports, diving, deep-sea fishing, and vibrant local culture. Property investment here combines lifestyle appeal with strong rental income potential from the thriving tourism sector.",
+        "demographics": {
+            "population": "25,000+",
+            "avgAge": "35",
+            "avgIncome": "KES 80,000/month"
+        },
+        "schools": [
+            "Diani Montessori",
+            "South Coast Academy"
+        ],
+        "parks": [
+            "Shimba Hills National Reserve",
+            "Colobus Conservation"
+        ],
+        "propertyStats": {
+            "avgPrice": "KES 28M",
+            "priceGrowth": "6.5%",
+            "rentalYield": "8.0%"
+        },
+        "featuredListings": [
+            "PROP-007"
+        ],
+        "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800",
+        "coordinates": [
+            -4.3477,
+            39.5682
+        ]
+    }
+]

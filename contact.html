@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us — Prime Properties Kenya</title>
+    <meta name="description"
+        content="Get in touch with Prime Properties Kenya. Schedule a viewing, request a valuation, or send us a message.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+
+<body>
+    <section class="page-hero">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>We'd love to hear from you. Reach out anytime — we're here to help.</p>
+        </div>
+    </section>
+    <section class="section">
+        <div class="container">
+            <div id="breadcrumbs-container"></div>
+            <div class="contact-grid">
+                <div>
+                    <h2 style="font-size:var(--fs-2xl);font-weight:800;margin-bottom:var(--space-xl)">Get In Touch</h2>
+                    <div class="contact-info-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <h4 style="font-weight:600;margin-bottom:4px">Office Address</h4>
+                            <p style="color:var(--text-light)">Prime Tower, 4th Floor<br>Westlands Road, Nairobi, Kenya
+                            </p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <h4 style="font-weight:600;margin-bottom:4px">Phone</h4>
+                            <p style="color:var(--text-light)">+254 722 000 000<br>+254 733 000 000</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="contact-icon">✉️</div>
+                        <div>
+                            <h4 style="font-weight:600;margin-bottom:4px">Email</h4>
+                            <p style="color:var(--text-light)">info@primepropertieske.com<br>sales@primepropertieske.com
+                            </p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <div class="contact-icon">🕐</div>
+                        <div>
+                            <h4 style="font-weight:600;margin-bottom:4px">Office Hours</h4>
+                            <p style="color:var(--text-light)">Mon – Fri: 8:00 AM – 6:00 PM<br>Sat: 9:00 AM – 3:00
+                                PM<br>Sun: By appointment</p>
+                        </div>
+                    </div>
+                    <div class="contact-map" id="contact-map"></div>
+                </div>
+                <div>
+                    <div style="background:var(--bg-light);padding:var(--space-2xl);border-radius:var(--radius-md)">
+                        <h3 style="font-size:var(--fs-xl);font-weight:700;margin-bottom:var(--space-lg)">Send Us a
+                            Message</h3>
+                        <form onsubmit="handleContactForm(event,'contact-form-msg')">
+                            <div class="form-group">
+                                <label for="contact-inquiry">Inquiry Type</label>
+                                <select class="form-control" id="contact-inquiry" required>
+                                    <option value="">Select an option</option>
+                                    <option>General Inquiry</option>
+                                    <option>Property Consultation</option>
+                                    <option>Schedule a Viewing</option>
+                                    <option>Home Valuation Request</option>
+                                    <option>Selling My Property</option>
+                                    <option>Investment Advice</option>
+                                </select>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group"><label>Full Name</label><input class="form-control"
+                                        placeholder="John Doe" required></div>
+                                <div class="form-group"><label>Email</label><input class="form-control" type="email"
+                                        placeholder="john@example.com" required></div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group"><label>Phone</label><input class="form-control" type="tel"
+                                        placeholder="+254 7XX XXX XXX" required></div>
+                                <div class="form-group"><label>Preferred Contact</label>
+                                    <select class="form-control">
+                                        <option>Phone Call</option>
+                                        <option>Email</option>
+                                        <option>WhatsApp</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group"><label>Message</label><textarea class="form-control" rows="5"
+                                    placeholder="Tell us about your property needs..." required></textarea></div>
+                            <div class="form-check" style="margin-bottom:var(--space-lg)">
+                                <input type="checkbox" id="gdpr-check" required>
+                                <label for="gdpr-check" style="font-size:var(--fs-sm);color:var(--text-light)">I agree
+                                    to the <a href="privacy.html">Privacy Policy</a> and consent to being
+                                    contacted.</label>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-lg" style="width:100%">Send
+                                Message</button>
+                            <div id="contact-form-msg" class="form-message" style="margin-top:var(--space-md)"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Chat Widget Placeholder -->
+    <div style="position:fixed;bottom:24px;right:24px;z-index:900">
+        <button onclick="alert('Live chat feature coming soon!')" class="btn btn-primary btn-icon"
+            style="width:60px;height:60px;font-size:1.5rem;box-shadow:var(--shadow-lg)"
+            aria-label="Open chat">💬</button>
+    </div>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            renderBreadcrumbs('#breadcrumbs-container', [{ label: 'Home', url: 'index.html' }, { label: 'Contact', url: '#' }]);
+            const map = L.map('contact-map').setView([-1.2674, 36.8110], 15);
+            L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { attribution: '&copy; OpenStreetMap' }).addTo(map);
+            L.marker([-1.2674, 36.8110]).addTo(map).bindPopup('<strong>Prime Properties Kenya</strong><br>Westlands Road, Nairobi').openPopup();
+        });
+    </script>
+</body>
+
+</html>

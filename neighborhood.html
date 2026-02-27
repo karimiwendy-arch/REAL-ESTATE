@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neighborhood Guide — Prime Properties Kenya</title>
+    <meta name="description"
+        content="Explore this neighborhood — property stats, schools, parks, and featured listings.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+
+<body>
+    <section class="page-hero" id="nbh-hero">
+        <div class="container">
+            <h1 id="nbh-name">Neighborhood</h1>
+            <p id="nbh-city"></p>
+        </div>
+    </section>
+    <section class="section">
+        <div class="container">
+            <div id="breadcrumbs-container"></div>
+            <div class="about-grid">
+                <div>
+                    <h2 style="font-size:var(--fs-2xl);font-weight:800;margin-bottom:var(--space-lg)">Overview</h2>
+                    <p id="nbh-overview" style="line-height:1.9;color:var(--text-light);margin-bottom:var(--space-2xl)">
+                    </p>
+                    <div class="stats-grid" style="grid-template-columns:repeat(3,1fr);margin-bottom:var(--space-2xl)">
+                        <div class="stat-item">
+                            <h3 id="nbh-avg-price" style="font-size:var(--fs-xl)"></h3>
+                            <p>Avg Price</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 id="nbh-growth" style="font-size:var(--fs-xl)"></h3>
+                            <p>Price Growth</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 id="nbh-yield" style="font-size:var(--fs-xl)"></h3>
+                            <p>Rental Yield</p>
+                        </div>
+                    </div>
+                    <h3 style="font-weight:700;margin-bottom:var(--space-md)">Demographics</h3>
+                    <div id="nbh-demographics" style="margin-bottom:var(--space-2xl)"></div>
+                    <h3 style="font-weight:700;margin-bottom:var(--space-md)">Schools</h3>
+                    <div id="nbh-schools" style="margin-bottom:var(--space-2xl)"></div>
+                    <h3 style="font-weight:700;margin-bottom:var(--space-md)">Parks & Recreation</h3>
+                    <div id="nbh-parks" style="margin-bottom:var(--space-xl)"></div>
+                </div>
+                <div>
+                    <div class="contact-map" id="nbh-map" style="height:350px;margin-bottom:var(--space-xl)"></div>
+                    <a href="listings.html" class="btn btn-primary" style="width:100%">View Homes in This Area →</a>
+                </div>
+            </div>
+            <div style="margin-top:var(--space-3xl)">
+                <h2 style="font-size:var(--fs-xl);font-weight:700;margin-bottom:var(--space-lg)">Featured Listings in
+                    This Area</h2>
+                <div class="property-grid" id="nbh-listings"></div>
+            </div>
+        </div>
+    </section>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/neighborhoods.js"></script>
+</body>
+
+</html>

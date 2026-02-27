@@ -1,0 +1,122 @@
+[
+    {
+        "id": "AGT-001",
+        "name": "Sarah Wanjiku",
+        "title": "Senior Property Consultant",
+        "specialties": [
+            "Luxury Homes",
+            "Residential",
+            "Investments"
+        ],
+        "bio": "With over 12 years of experience in Kenya's real estate market, Sarah specializes in luxury residential properties across Nairobi's prime neighborhoods. Her deep understanding of market trends and exceptional client service have earned her multiple industry awards. Sarah holds a degree in Real Estate Management from the University of Nairobi and is a certified property valuer.",
+        "photo": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400",
+        "phone": "+254 722 123 456",
+        "email": "sarah@primepropertieske.com",
+        "listings": [
+            "PROP-001",
+            "PROP-003"
+        ],
+        "testimonials": [
+            {
+                "text": "Sarah helped us find our dream home in Runda. Her knowledge of the area and attention to detail made the entire process smooth and enjoyable.",
+                "author": "James & Mary Kimani",
+                "role": "Homebuyers"
+            },
+            {
+                "text": "Professional, responsive, and truly cares about her clients. Sarah went above and beyond to ensure we got the best deal.",
+                "author": "David Ochieng",
+                "role": "Investor"
+            }
+        ]
+    },
+    {
+        "id": "AGT-002",
+        "name": "Michael Odera",
+        "title": "Commercial & Residential Specialist",
+        "specialties": [
+            "Commercial",
+            "Apartments",
+            "New Developments"
+        ],
+        "bio": "Michael brings 8 years of expertise in both commercial and residential real estate. Known for his analytical approach and strong negotiation skills, he has successfully closed deals worth over KES 2 billion. Michael is passionate about helping first-time buyers navigate the property market and regularly conducts free homebuyer workshops.",
+        "photo": "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400",
+        "phone": "+254 733 456 789",
+        "email": "michael@primepropertieske.com",
+        "listings": [
+            "PROP-002",
+            "PROP-006"
+        ],
+        "testimonials": [
+            {
+                "text": "Michael's market knowledge is outstanding. He found us the perfect apartment in Westlands within our budget.",
+                "author": "Amina Hassan",
+                "role": "First-time Buyer"
+            },
+            {
+                "text": "A true professional who listens to your needs and delivers results. Highly recommended!",
+                "author": "Peter Mwangi",
+                "role": "Property Developer"
+            }
+        ]
+    },
+    {
+        "id": "AGT-003",
+        "name": "Grace Njeri",
+        "title": "Coastal Properties Expert",
+        "specialties": [
+            "Coastal Properties",
+            "Holiday Homes",
+            "Rentals"
+        ],
+        "bio": "Grace is our coastal properties specialist with deep knowledge of Mombasa, Diani, and Malindi real estate markets. With 6 years of experience, she has helped dozens of clients find their perfect beach getaway or investment property. Grace is bilingual in English and Swahili and is known for her warm, client-first approach.",
+        "photo": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400",
+        "phone": "+254 711 789 012",
+        "email": "grace@primepropertieske.com",
+        "listings": [
+            "PROP-004",
+            "PROP-007"
+        ],
+        "testimonials": [
+            {
+                "text": "Grace helped us find an amazing beachfront property in Diani. Her local knowledge and connections made all the difference.",
+                "author": "Robert & Lisa Brown",
+                "role": "International Buyers"
+            },
+            {
+                "text": "If you're looking for property on the Kenyan coast, Grace is the person to talk to. Incredibly knowledgeable and helpful.",
+                "author": "Fatma Ali",
+                "role": "Investor"
+            }
+        ]
+    },
+    {
+        "id": "AGT-004",
+        "name": "Daniel Kiprop",
+        "title": "Land & Development Consultant",
+        "specialties": [
+            "Land Sales",
+            "Development Projects",
+            "Valuations"
+        ],
+        "bio": "Daniel is a registered land surveyor and real estate consultant with 10 years of experience in land transactions and property development. He specializes in finding prime land parcels for residential and commercial development across Kenya. His technical expertise in land surveying and due diligence ensures every transaction is secure and transparent.",
+        "photo": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400",
+        "phone": "+254 700 345 678",
+        "email": "daniel@primepropertieske.com",
+        "listings": [
+            "PROP-005",
+            "PROP-008"
+        ],
+        "testimonials": [
+            {
+                "text": "Daniel's expertise in land matters gave us complete confidence throughout the purchase process. His due diligence was thorough and professional.",
+                "author": "Christine Wambui",
+                "role": "Land Buyer"
+            },
+            {
+                "text": "Knowledgeable, trustworthy, and efficient. Daniel made our land acquisition seamless.",
+                "author": "Hassan Juma",
+                "role": "Developer"
+            }
+        ]
+    }
+]

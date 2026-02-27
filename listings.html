@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Property Listings — Prime Properties Kenya</title>
+    <meta name="description"
+        content="Browse properties for sale and rent across Kenya. Filter by type, price, bedrooms, and location with interactive map view.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+
+<body>
+    <section class="page-hero">
+        <div class="container">
+            <h1>Property Listings</h1>
+            <p>Find your perfect property from our extensive collection across Kenya</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div id="breadcrumbs-container"></div>
+            <!-- FILTERS -->
+            <div class="filters-bar fade-in">
+                <div class="filters-row">
+                    <div class="filter-group">
+                        <label for="filter-type">Property Type</label>
+                        <select class="form-control" id="filter-type">
+                            <option value="">All Types</option>
+                            <option>House</option>
+                            <option>Apartment</option>
+                            <option>Land</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="filter-min-price">Min Price (KES)</label>
+                        <select class="form-control" id="filter-min-price">
+                            <option value="">No Min</option>
+                            <option value="5000000">5M</option>
+                            <option value="10000000">10M</option>
+                            <option value="20000000">20M</option>
+                            <option value="30000000">30M</option>
+                            <option value="50000000">50M</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="filter-max-price">Max Price (KES)</label>
+                        <select class="form-control" id="filter-max-price">
+                            <option value="">No Max</option>
+                            <option value="10000000">10M</option>
+                            <option value="20000000">20M</option>
+                            <option value="30000000">30M</option>
+                            <option value="50000000">50M</option>
+                            <option value="100000000">100M</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="filter-beds">Bedrooms</label>
+                        <select class="form-control" id="filter-beds">
+                            <option value="">Any</option>
+                            <option>1</option>
+                            <option>2</option>
+                            <option>3</option>
+                            <option>4</option>
+                            <option>5+</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="filter-sort">Sort By</label>
+                        <select class="form-control" id="filter-sort">
+                            <option value="newest">Newest</option>
+                            <option value="price-asc">Price: Low to High</option>
+                            <option value="price-desc">Price: High to Low</option>
+                            <option value="size">Largest</option>
+                        </select>
+                    </div>
+                    <button class="btn btn-primary" onclick="applyFilters()">Search</button>
+                </div>
+            </div>
+
+            <!-- LISTINGS + MAP -->
+            <div class="listings-layout">
+                <div>
+                    <div class="property-grid" id="listings-grid"></div>
+                    <div class="pagination" id="pagination"></div>
+                </div>
+                <div class="map-container">
+                    <div id="listings-map"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/listings.js"></script>
+</body>
+
+</html>
